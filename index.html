@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flag Master 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Стартовый экран -->
+        <div id="screen-start">
+            <h1 class="title">Флаги Европы</h1>
+            <p class="subtitle">Сможешь пройти оба уровня?</p>
+            <button class="btn-action" onclick="app.start(1)">Начать игру</button>
+        </div>
+
+        <!-- Игровой экран -->
+        <div id="screen-game" class="hidden">
+            <div class="header">
+                <div class="stat-card">
+                    <span class="label">Уровень</span>
+                    <span id="lvl" class="val">1</span>
+                </div>
+                <div id="box-time" class="stat-card hidden">
+                    <span class="label">Время</span>
+                    <span id="time" class="val highlight-time">60</span>
+                </div>
+                <div id="box-lives" class="stat-card">
+                    <span class="label">Жизни</span>
+                    <span id="lives" class="val highlight-lives">3</span>
+                </div>
+            </div>
+
+            <h2 id="country-name">...</h2>
+
+            <div class="options-grid" id="grid"></div>
+            <div id="msg"></div>
+        </div>
+
+        <!-- Финальный экран -->
+        <div id="screen-end" class="hidden">
+            <h2 id="end-title">Игра окончена</h2>
+            <p class="score-text">Ваш счет: <span id="final-score">0</span></p>
+            <button class="btn-action" onclick="location.reload()">Попробовать еще раз</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
